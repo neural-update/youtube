@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
-  "geradoEm": "2026-12-02T03:55:32.221Z",
-  "ate": "2026-12-06",
+  "geradoEm": "2026-12-06T16:49:30.085Z",
+  "ate": "2026-12-07",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -498,6 +498,30 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/45bfb0c7-72d3-434a-8bc3-9c21e70b9d00.mp4",
       "titulo": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨",
       "texto": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨\n\nFonte: EarthSky\n\nNum céu bem escuro e sem Lua, uma pessoa consegue ver por volta de 2.\n\n#estrelas #ceu #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-a-proxima-artemis-nao-vai-pousar-na-lua",
+      "tipo": "news",
+      "dueAt": "2026-12-07T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/90479350-fec6-4249-9b07-291fdeaf845a.mp4",
+      "titulo": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀",
+      "texto": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀\n\nFonte: NASA\n\nA tripulação da Artemis III (Randy Bresnik, Frank Rubio e Andre Douglas, da NASA, e o italiano Luca Parmitano, da ESA) foi ver de perto a cápsula Orion no Centro Espacial Kennedy, na Flórida; a visita foi divulgada pela Lockheed Martin em 02/12/2026.\n\n#artemis #nasa #espaco #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl121-venera-13-a-sonda-que-pousou-no-inferno-de-venus",
+      "tipo": "aula",
+      "dueAt": "2026-12-07T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/1fb5883f-0c68-43d4-9fc7-b76247c4e47d.mp4",
+      "titulo": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋",
+      "texto": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋\n\nFonte: NASA NSSDCA\n\nA Venera 13, da União Soviética, pousou em Vênus em 01/03/1982.\n\n#venus #astronomia #aula #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-raio-cai-sim-duas-vezes-no-mesmo-lugar",
+      "tipo": "viral",
+      "dueAt": "2026-12-07T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d22d3ade-1002-4e5e-a072-ecb7ca619277.mp4",
+      "titulo": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns seis por ano) ⚡",
+      "texto": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns seis por ano) ⚡\n\nFonte: INPE\n\nO ditado está errado: raio cai, sim, mais de uma vez no mesmo lugar.\n\n#raio #curiosidades #brasil #astronomia #ciencia #neuralupdate"
     }
   ]
 }
