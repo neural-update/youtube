@@ -130,7 +130,7 @@ ela entra). Sem isso a imagem troca no relógio e não no assunto. Piso de 3,5s/
 | `carrossel/enfileira.js` + `poe-na-fila.js` | `--copiar <worktree do site>` põe os JPG em `neural-update-forge/public/carrossel/` (push = deploy); sem `--copiar` confere as URLs e gera os itens; `poe-na-fila.js` junta na fila do Insta (worktree limpo do origin) |
 | `troca-cta-projetor.js` | exemplo de troca de vídeo agendado com metadados copiados do vídeo que está no canal (12/09) |
 
-Removidos na poda de 10-11/09/2026 (histórico no cofre `Horvat25/neural-update-youtube`):
+Removidos na poda de 10-11/09/2026 (histórico no cofre `neural-update/youtube`):
 os montadores de lote de julho/agosto (`build-lote*`, `lote-*ago.js`, `gen-*.ps1`), o CTA
 colado no fim (`cta.js`, `append-*-cta.js`, `cta-kindle-lote.js`) e os VSL antigos.
 

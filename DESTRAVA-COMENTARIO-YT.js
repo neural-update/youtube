@@ -21,7 +21,7 @@ const path = require('path');
 const AQUI = __dirname;
 const TOK = path.join(AQUI, '.yt-tokens.json');
 const ESCOPO = 'https://www.googleapis.com/auth/youtube.force-ssl';
-const SECRETS = 'https://github.com/Horvat25/gram-text-wizard/settings/secrets/actions';
+const SECRETS = 'https://github.com/neural-update/instagram-facebook/settings/secrets/actions';
 
 const linha = (t) => console.log('\n' + t);
 
