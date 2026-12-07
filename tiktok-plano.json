@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-08",
+  "ate": "2026-12-09",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -546,6 +546,30 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/aca67c9c-4930-4b33-bcd1-a2679b022cf1.mp4",
       "titulo": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀",
       "texto": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀\n\nFonte: NASA Earth Observatory\n\nEm março de 2004, um ciclone que se formou no Atlântico Sul ganhou força de furacão e chegou ao litoral sul de Santa Catarina na noite de 27 para 28 de março, com ventos estimados acima de 150 km/h.\n\n#furacao #santacatarina #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-a-amazon-vai-lancar-mais-5-mil-satelites",
+      "tipo": "news",
+      "dueAt": "2026-12-09T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/cd273d4f-846f-4bda-8c8c-6ccfe07663a4.mp4",
+      "titulo": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️",
+      "texto": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️\n\nFonte: Amazon\n\nEm 03/12/2026, a Amazon anunciou um contrato de 120 lançamentos com o foguete New Glenn, da Blue Origin, para colocar em órbita mais de 5 mil satélites da sua rede de internet, a Amazon Leo, a partir de 2029; parte deles vai mandar internet direto para o celular.\n\n#satelites #espaco #ceu #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl123-o-hubble-foi-lancado-miope",
+      "tipo": "aula",
+      "dueAt": "2026-12-09T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6af80114-5c85-4fcc-a48c-1be0db83e333.mp4",
+      "titulo": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓",
+      "texto": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓\n\nFonte: NASA\n\nO telescópio espacial Hubble foi lançado em 24/04/1990 e as primeiras imagens chegaram borradas.\n\n#hubble #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-o-topo-do-mundo-nao-e-o-everest",
+      "tipo": "viral",
+      "dueAt": "2026-12-09T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c3f569e0-d27f-4641-b571-507afe0756c6.mp4",
+      "titulo": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️",
+      "texto": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️\n\nFonte: NOAA\n\nO Everest é a montanha mais alta acima do nível do mar: 8.\n\n#everest #curiosidades #terra #astronomia #ciencia #neuralupdate"
     }
   ]
 }
