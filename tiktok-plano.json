@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-09",
+  "ate": "2026-12-10",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -570,6 +570,30 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c3f569e0-d27f-4641-b571-507afe0756c6.mp4",
       "titulo": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️",
       "texto": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️\n\nFonte: NOAA\n\nO Everest é a montanha mais alta acima do nível do mar: 8.\n\n#everest #curiosidades #terra #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-gaia-o-maior-mapa-da-galaxia-saiu",
+      "tipo": "news",
+      "dueAt": "2026-12-10T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/54fefafb-faed-4ff4-9ac8-c926dec6042a.mp4",
+      "titulo": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌",
+      "texto": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌\n\nFonte: ESA\n\nEm 02/12/2026, a Agência Espacial Europeia publicou o quarto pacote de dados da sonda Gaia (Gaia DR4): posições, brilhos e movimentos de quase dois bilhões de estrelas da Via Láctea (cerca de 2,8 bilhões de objetos no total), a partir de 66 meses de observação (julho de 2014 a janeiro de 2020) e cerca de 1,5 trilhão de medições.\n\n#vialactea #astronomia #universo #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl124-as-fotos-de-plutao-levaram-mais-de-um-ano-pra-chegar",
+      "tipo": "aula",
+      "dueAt": "2026-12-10T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/978b7ec8-aab9-4576-9e85-ea9711688acd.mp4",
+      "titulo": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢",
+      "texto": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢\n\nFonte: NASA Science\n\nA sonda New Horizons, da NASA, foi lançada em 19/01/2006 e passou por Plutão em 14/07/2015, depois de nove anos e meio de viagem; a parte mais próxima do encontro durou só algumas horas.\n\n#plutao #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-em-sao-paulo-a-sua-sombra-some-ao-meio-dia",
+      "tipo": "viral",
+      "dueAt": "2026-12-10T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/602d8fbf-81b2-40ae-a4f8-450bdbcf692e.mp4",
+      "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
+      "texto": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️\n\nFonte: posição do Sol calculada para São Paulo (astronomy-engine)\n\nO Trópico de Capricórnio passa pela cidade de São Paulo. No dia 21/12, ao meio-dia, o Sol fica praticamente no alto da cabeça.\n\n#saopaulo #sol #curiosidades #astronomia #ciencia #neuralupdate"
     }
   ]
 }
