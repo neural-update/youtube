@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
-  "geradoEm": "2026-12-06T16:49:30.085Z",
-  "ate": "2026-12-07",
+  "geradoEm": "2026-12-07T11:33:30.472Z",
+  "ate": "2026-12-08",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -522,6 +522,30 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d22d3ade-1002-4e5e-a072-ecb7ca619277.mp4",
       "titulo": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns seis por ano) ⚡",
       "texto": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns seis por ano) ⚡\n\nFonte: INPE\n\nO ditado está errado: raio cai, sim, mais de uma vez no mesmo lugar.\n\n#raio #curiosidades #brasil #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-europa-clipper-passou-a-3-mil-km-da-terra",
+      "tipo": "news",
+      "dueAt": "2026-12-08T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e250137d-7a2f-47f3-9039-e910406ff4fc.mp4",
+      "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
+      "texto": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀\n\nFonte: NASA Science\n\nEm 03/12/2026, às 17h14 (horário de Brasília), a nave Europa Clipper, da NASA, passou entre 3.\n\n#nasa #jupiter #espaco #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl122-como-voar-em-marte-se-la-quase-nao-tem-ar",
+      "tipo": "aula",
+      "dueAt": "2026-12-08T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/959f6ab9-6bd6-4d50-949d-a53fa400ccc9.mp4",
+      "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
+      "texto": "Como voar em MARTE se lá quase não tem ar? 🚁\n\nFonte: NASA Science\n\nEm 19/04/2021, o helicóptero Ingenuity, da NASA, com 1,8 kg, fez o primeiro voo com motor e controlado em outro planeta, em Marte.\n\n#marte #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-santa-catarina-ja-teve-um-furacao",
+      "tipo": "viral",
+      "dueAt": "2026-12-08T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/aca67c9c-4930-4b33-bcd1-a2679b022cf1.mp4",
+      "titulo": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀",
+      "texto": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀\n\nFonte: NASA Earth Observatory\n\nEm março de 2004, um ciclone que se formou no Atlântico Sul ganhou força de furacão e chegou ao litoral sul de Santa Catarina na noite de 27 para 28 de março, com ventos estimados acima de 150 km/h.\n\n#furacao #santacatarina #curiosidades #astronomia #ciencia #neuralupdate"
     }
   ]
 }
