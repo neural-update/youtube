@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-10",
+  "ate": "2026-12-11T23:23:00.000Z",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -594,6 +594,14 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/602d8fbf-81b2-40ae-a4f8-450bdbcf692e.mp4",
       "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
       "texto": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️\n\nFonte: posição do Sol calculada para São Paulo (astronomy-engine)\n\nO Trópico de Capricórnio passa pela cidade de São Paulo. No dia 21/12, ao meio-dia, o Sol fica praticamente no alto da cabeça.\n\n#saopaulo #sol #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-uma-nuvem-pesa-cem-elefantes",
+      "tipo": "viral",
+      "dueAt": "2026-12-11T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f75b307f-d932-4bda-ab14-6cb08107bc47.mp4",
+      "titulo": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️",
+      "texto": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️\n\nFonte: USGS\n\nUma nuvem cúmulo comum, daquelas branquinhas de dia de sol, ocupa mais ou menos um quilômetro cúbico e guarda cerca de 500 toneladas de água: o peso de uns cem elefantes.\n\n#nuvem #curiosidades #ciencia #astronomia #neuralupdate"
     }
   ]
 }
