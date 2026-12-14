@@ -1,0 +1,62 @@
+# Publica no TikTok SÓ as respostas aprovadas pelo Marcelo (tiktok-comentarios/respostas-pendentes.json). 14/12/2026.
+# 2 por rodada, com intervalo. Roda ao empurrar o arquivo e de hora em hora das 08h às 22h BRT até zerar.
+name: tiktok-comentarios-responde
+
+on:
+  push:
+    paths:
+      - 'tiktok-comentarios/respostas-pendentes.json'
+  schedule:
+    - cron: '23 11-23,0,1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-comentarios
+  cancel-in-progress: false
+
+jobs:
+  responde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tem algo aprovado?
+        id: tem
+        run: |
+          n=$(node -e "const l=require('./tiktok-comentarios/respostas-pendentes.json');console.log(l.filter(x=>x.aprovado_em&&!x.publicado_em&&!x.erro).length)")
+          echo "n=$n" >> "$GITHUB_OUTPUT"; echo "aprovados esperando: $n"
+      - name: Responder
+        if: steps.tem.outputs.n != '0'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: node tiktok-comentarios/responde.mjs
+      - name: Guardar status
+        if: steps.tem.outputs.n != '0'
+        run: |
+          set -e
+          cp tiktok-comentarios/respostas-pendentes.json /tmp/pend.json
+          git config user.name  "tiktok-comentarios"
+          git config user.email "tiktok-comentarios@users.noreply.github.com"
+          for tentativa in 1 2 3 4 5; do
+            git fetch -q origin master
+            git reset --hard -q origin/master
+            # junta: o status vem desta rodada; itens novos que chegaram no meio do caminho ficam
+            node -e "
+              const fs=require('fs');const f='tiktok-comentarios/respostas-pendentes.json';
+              const nova=JSON.parse(fs.readFileSync('/tmp/pend.json','utf8'));const atual=JSON.parse(fs.readFileSync(f,'utf8'));
+              const st=new Map(nova.map(x=>[x.id_comentario,x]));
+              const out=atual.map(x=>{const s=st.get(x.id_comentario);return s&&s.resposta===x.resposta?{...x,publicado_em:s.publicado_em,id_resposta:s.id_resposta,erro:s.erro}:x;});
+              fs.writeFileSync(f,JSON.stringify(out,null,2)+'\n');"
+            git add tiktok-comentarios/respostas-pendentes.json
+            if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+            git commit -q -m "tiktok comentarios: status das respostas $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+            if git push -q origin HEAD:master; then echo "salvo"; exit 0; fi
+            sleep 5
+          done
+          exit 1

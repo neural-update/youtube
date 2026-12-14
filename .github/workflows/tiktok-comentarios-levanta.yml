@@ -1,0 +1,51 @@
+# Levanta os comentários do TikTok @neuralupdate1 pelo Zernio (SÓ LEITURA). 14/12/2026.
+# Repositório PÚBLICO: o resultado sai CIFRADO (tiktok-comentarios/levantamento.enc.json); log só com contagens.
+# Abrir no PC com Instagram/_privado/chave/priv.pem (mesma chave do levantamento do Insta).
+name: tiktok-comentarios-levanta
+
+on:
+  push:
+    paths:
+      - 'tiktok-comentarios/levanta.gatilho'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-comentarios
+  cancel-in-progress: false
+
+jobs:
+  levanta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Autoteste da cifra
+        run: node tiktok-comentarios/levanta.mjs --autoteste
+      - name: Levantar
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          LEVANTA_SAIDA: /tmp/levantamento-tt.enc.json
+        run: node tiktok-comentarios/levanta.mjs
+      - name: Guardar (cifrado)
+        run: |
+          set -e
+          [ -s /tmp/levantamento-tt.enc.json ] || { echo "sem resultado"; exit 0; }
+          git config user.name  "tiktok-comentarios"
+          git config user.email "tiktok-comentarios@users.noreply.github.com"
+          for tentativa in 1 2 3 4 5; do
+            git fetch -q origin master
+            git reset --hard -q origin/master
+            cp /tmp/levantamento-tt.enc.json tiktok-comentarios/levantamento.enc.json
+            git add tiktok-comentarios/levantamento.enc.json
+            if git diff --cached --quiet; then echo "ja estava igual"; exit 0; fi
+            git commit -q -m "tiktok comentarios: levantamento cifrado em $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push -q origin HEAD:master; then echo "salvo"; exit 0; fi
+            sleep 5
+          done
+          exit 1
