@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-16",
+  "ate": "2026-12-17",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -730,6 +730,14 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a3c6cde8-c954-40d6-8af6-55636d2f92d8.mp4",
       "titulo": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐",
       "texto": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐\n\nFonte: ESA e NASA (Cassini-Huygens)\n\nEm 14 de janeiro de 2005, a sonda europeia Huygens, levada até Saturno pela nave Cassini, pousou em Titã, a maior lua de Saturno.\n\n#tita #saturno #astronomia #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "nw-dois-buracos-negros-gigantes-quase-colados",
+      "tipo": "noticia",
+      "dueAt": "2026-12-17T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/157de717-c17f-49ed-a570-9006e9f517ae.mp4",
+      "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
+      "texto": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️\n\nFonte: NASA (telescópio Chandra)\n\nAstrônomos acharam, no sistema MG B2016+112, o par de buracos negros supermassivos mais próximo já confirmado do começo do universo: os dois estão a 570 anos-luz um do outro, e a luz que vemos saiu deles quando o universo tinha cerca de 2 bilhões de anos.\n\n#buraconegro #nasa #astronomia #ciencia #neuralupdate\n"
     }
   ]
 }
