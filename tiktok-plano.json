@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-14",
+  "ate": "2026-12-15",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -690,6 +690,30 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ff8bf40f-d453-4f20-a100-32f12edb56ec.mp4",
       "titulo": "Você está a 1.600 KM/H agora (e não sente nada) 🌎",
       "texto": "Você está a 1.600 KM/H agora (e não sente nada) 🌎\n\nFonte: NASA\n\nA Terra dá uma volta em torno de si mesma por dia.\n\n🌌 O projetor de galáxia está no link da bio. #publi Link de afiliado: posso ganhar comissão, sem custo extra pra você.\n\n#terra #fisica #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-o-webb-viu-um-planeta-soltar-uma-labareda",
+      "tipo": "noticia",
+      "dueAt": "2026-12-15T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/81e02fb1-b947-413d-879f-6ff85c16aaaf.mp4",
+      "titulo": "O Webb viu um PLANETA soltar uma labareda (coisa que só estrela fazia) ⚡",
+      "texto": "O Webb viu um PLANETA soltar uma labareda (coisa que só estrela fazia) ⚡\n\nFonte: estudo do telescópio James Webb (NASA/ESA/CSA)\n\nUm levantamento do telescópio James Webb no aglomerado da Nebulosa de Órion, um berçário de estrelas com 1 a 3 milhões de anos, analisou centenas de objetos menores que estrelas.\n\n#jameswebb #nebulosadeorion #astronomia #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "pl129-o-panico-do-cometa-halley-em-1910",
+      "tipo": "aula",
+      "dueAt": "2026-12-15T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a1158b84-6a2e-4075-b64d-34e9fda0ac03.mp4",
+      "titulo": "Em 1910, gente comprou PÍLULA contra um cometa (e a Terra passou pela cauda dele) ☄️",
+      "texto": "Em 1910, gente comprou PÍLULA contra um cometa (e a Terra passou pela cauda dele) ☄️\n\nFonte: NASA e jornais de 1910\n\nEm maio de 1910, o cometa Halley passou tão perto que a Terra ia atravessar a cauda dele, na noite de 18 pra 19 de maio.\n\n#cometa #halley #astronomia #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "viral-em-1054-uma-estrela-apareceu-de-dia",
+      "tipo": "viral",
+      "dueAt": "2026-12-15T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e39d39f9-a3e9-44b4-9f6f-d7e4f41e0625.mp4",
+      "titulo": "Em 1054, uma estrela apareceu DE DIA no céu (e os restos dela estão em Touro) 💥",
+      "texto": "Em 1054, uma estrela apareceu DE DIA no céu (e os restos dela estão em Touro) 💥\n\nFonte: NASA (Hubble e Chandra)\n\nEm julho de 1054, astrônomos chineses anotaram uma \"estrela convidada\" tão forte que dava pra ver em pleno dia, durante 23 dias.\n\n#supernova #astronomia #ceunoturno #ciencia #neuralupdate\n"
     }
   ]
 }
