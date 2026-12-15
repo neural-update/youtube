@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-15",
+  "ate": "2026-12-16",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -714,6 +714,14 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e39d39f9-a3e9-44b4-9f6f-d7e4f41e0625.mp4",
       "titulo": "Em 1054, uma estrela apareceu DE DIA no céu (e os restos dela estão em Touro) 💥",
       "texto": "Em 1054, uma estrela apareceu DE DIA no céu (e os restos dela estão em Touro) 💥\n\nFonte: NASA (Hubble e Chandra)\n\nEm julho de 1054, astrônomos chineses anotaram uma \"estrela convidada\" tão forte que dava pra ver em pleno dia, durante 23 dias.\n\n#supernova #astronomia #ceunoturno #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "nw-a-voyager-1-voltou-a-falar-com-a-terra",
+      "tipo": "noticia",
+      "dueAt": "2026-12-16T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3683deb2-9307-4d1e-be92-aaa0b79bae81.mp4",
+      "titulo": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡",
+      "texto": "A Voyager 1 VOLTOU a falar com a Terra (depois de semanas em silêncio) 📡\n\nFonte: NASA/JPL\n\nA Voyager 1, a nave mais distante da Terra, ficou cerca de três semanas sem mandar dados.\n\n#voyager #nasa #astronomia #ciencia #neuralupdate\n"
     }
   ]
 }
