@@ -50,8 +50,8 @@ jobs:
             node -e "
               const fs=require('fs');const f='tiktok-comentarios/respostas-pendentes.json';
               const nova=JSON.parse(fs.readFileSync('/tmp/pend.json','utf8'));const atual=JSON.parse(fs.readFileSync(f,'utf8'));
-              const st=new Map(nova.map(x=>[x.id_comentario+"|"+x.resposta,x]));
-              const out=atual.map(x=>{const s=st.get(x.id_comentario+"|"+x.resposta);return s?{...x,publicado_em:s.publicado_em,id_resposta:s.id_resposta,erro:s.erro}:x;});
+              const st=new Map(nova.map(x=>[x.id_comentario+'|'+x.resposta,x]));
+              const out=atual.map(x=>{const s=st.get(x.id_comentario+'|'+x.resposta);return s?{...x,publicado_em:s.publicado_em,id_resposta:s.id_resposta,erro:s.erro}:x;});
               fs.writeFileSync(f,JSON.stringify(out,null,2)+'\n');"
             git add tiktok-comentarios/respostas-pendentes.json
             if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
