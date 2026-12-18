@@ -1,7 +1,7 @@
 {
   "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
   "geradoEm": "2026-12-07T11:33:30.472Z",
-  "ate": "2026-12-19",
+  "ate": "2026-12-20",
   "itens": [
     {
       "slug": "pl98-pan-a-lua-pastel",
@@ -732,14 +732,6 @@
       "texto": "A sonda que pousou numa lua de SATURNO (e achou pedras de gelo) 🪐\n\nFonte: ESA e NASA (Cassini-Huygens)\n\nEm 14 de janeiro de 2005, a sonda europeia Huygens, levada até Saturno pela nave Cassini, pousou em Titã, a maior lua de Saturno.\n\n#tita #saturno #astronomia #ciencia #neuralupdate\n"
     },
     {
-      "slug": "nw-dois-buracos-negros-gigantes-quase-colados",
-      "tipo": "noticia",
-      "dueAt": "2026-12-17T15:17:00.000Z",
-      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/157de717-c17f-49ed-a570-9006e9f517ae.mp4",
-      "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
-      "texto": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️\n\nFonte: NASA (telescópio Chandra)\n\nAstrônomos acharam, no sistema MG B2016+112, o par de buracos negros supermassivos mais próximo já confirmado do começo do universo: os dois estão a 570 anos-luz um do outro, e a luz que vemos saiu deles quando o universo tinha cerca de 2 bilhões de anos.\n\n#buraconegro #nasa #astronomia #ciencia #neuralupdate\n"
-    },
-    {
       "slug": "viral-amanha-a-lua-fica-colada-em-saturno",
       "tipo": "viral",
       "dueAt": "2026-12-16T23:23:00.000Z",
@@ -748,12 +740,12 @@
       "texto": "AMANHÃ (17/12) a Lua fica COLADA em Saturno (olhe pro noroeste às 21h) 🌙🪐\n\nFonte: posições calculadas para São Paulo (astronomy-engine)\n\nAmanhã à noite, quinta, 17 de dezembro, a Lua e Saturno ficam o mais perto um do outro nesta semana.\n\n#saturno #lua #ceudehoje #astronomia #ciencia #neuralupdate\n"
     },
     {
-      "slug": "viral-em-1859-a-noite-virou-manha",
-      "tipo": "viral",
-      "dueAt": "2026-12-17T23:23:00.000Z",
-      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/88f4300f-816d-44b9-8332-a69fd5a15477.mp4",
-      "titulo": "Em 1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡",
-      "texto": "Em 1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡\n\nFonte: NASA e NOAA\n\nEm 1º de setembro de 1859, o astrônomo inglês Richard Carrington viu um clarão branco numa mancha do Sol.\n\n#tempestadesolar #aurora #sol #astronomia #ciencia #neuralupdate\n"
+      "slug": "nw-dois-buracos-negros-gigantes-quase-colados",
+      "tipo": "noticia",
+      "dueAt": "2026-12-17T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/157de717-c17f-49ed-a570-9006e9f517ae.mp4",
+      "titulo": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️",
+      "texto": "Acharam dois buracos negros GIGANTES quase colados (um estava escondido) 🕳️\n\nFonte: NASA (telescópio Chandra)\n\nAstrônomos acharam, no sistema MG B2016+112, o par de buracos negros supermassivos mais próximo já confirmado do começo do universo: os dois estão a 570 anos-luz um do outro, e a luz que vemos saiu deles quando o universo tinha cerca de 2 bilhões de anos.\n\n#buraconegro #nasa #astronomia #ciencia #neuralupdate\n"
     },
     {
       "slug": "pl132-a-primeira-foto-do-outro-lado-da-lua",
@@ -762,6 +754,14 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/57e497bd-a760-46d2-8183-a6324a87ff20.mp4",
       "titulo": "A primeira foto do OUTRO lado da Lua (e ela tinha outra cara) 🌕",
       "texto": "A primeira foto do OUTRO lado da Lua (e ela tinha outra cara) 🌕\n\nFonte: NASA (missão Luna 3)\n\nA Lua mostra sempre a mesma face pra Terra, porque gira em torno de si no mesmo tempo em que dá a volta na gente.\n\n#lua #astronomia #espaco #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "viral-em-1859-a-noite-virou-manha",
+      "tipo": "viral",
+      "dueAt": "2026-12-17T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/88f4300f-816d-44b9-8332-a69fd5a15477.mp4",
+      "titulo": "Em 1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡",
+      "texto": "Em 1859, a NOITE virou manhã (e os telégrafos funcionaram sem bateria) ⚡\n\nFonte: NASA e NOAA\n\nEm 1º de setembro de 1859, o astrônomo inglês Richard Carrington viu um clarão branco numa mancha do Sol.\n\n#tempestadesolar #aurora #sol #astronomia #ciencia #neuralupdate\n"
     },
     {
       "slug": "nw-asteroides-que-giram-rapido-demais",
@@ -802,6 +802,14 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/06f0999e-07a5-43c8-b13f-dfdab9a6a7ee.mp4",
       "titulo": "Em 1974, a Terra mandou uma CARTA pras estrelas (e ela ainda não chegou) ✉️",
       "texto": "Em 1974, a Terra mandou uma CARTA pras estrelas (e ela ainda não chegou) ✉️\n\nFonte: SETI Institute\n\nEm 1974, a antena de Arecibo, em Porto Rico, mandou pro espaço uma mensagem de rádio feita de zeros e uns que forma um desenho. Ela vai levar uns 25 mil anos pra chegar.\n\n🌌 O projetor de galáxia está no link da bio. Link de afiliado: posso ganhar comissão, sem custo extra pra você. #publi\n\n#arecibo #astronomia #espaco #ciencia #neuralupdate\n"
+    },
+    {
+      "slug": "nw-uma-nave-viu-o-mar-da-terra-brilhar",
+      "tipo": "noticia",
+      "dueAt": "2026-12-20T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/26eb5d2f-ad57-4ee9-9c20-c9973964f196.mp4",
+      "titulo": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊",
+      "texto": "Uma nave olhou pra Terra de longe e viu o MAR brilhar (é assim que vão achar oceanos lá fora) 🌊\n\nFonte: NASA\n\nA nave OSIRIS-APEX, da NASA, olhou pra Terra de uns 16 milhões de quilômetros e captou o reflexo do Sol nos oceanos. É esse brilho que vão procurar em planetas de outras estrelas.\n\n#nasa #terra #astronomia #ciencia #neuralupdate\n"
     }
   ]
 }
