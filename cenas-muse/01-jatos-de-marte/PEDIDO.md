@@ -1,3 +1,9 @@
+# CANCELADO em 23/12/2026: NÃO GERAR NENHUMA CENA DESTE PEDIDO
+
+O tema foi trocado. Aguardar um pedido novo. Nada abaixo vale mais.
+
+---
+
 # Pedido 01: os jatos de Marte que nenhuma câmera filmou
 
 Vídeo teste (Short de ~40 s). O Muse gera as 7 cenas. Voz, legenda, trilha e marca ficam com a edição do Neural Update.
