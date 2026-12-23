@@ -1,6 +1,6 @@
 # cenas-muse
 
-> Esta pasta existe igual nos ramos master e main. O Muse pode salvar as cenas em qualquer um dos dois.
+> O Muse lê e salva no PC, em `D:\Neural Update\cenas-muse`. Esta cópia no GitHub é só reserva.
 
 Pasta da Horvat (Muse) na Neural Update, criada a pedido do Marcelo em 23/12/2026.
 

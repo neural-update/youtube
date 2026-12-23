@@ -1,18 +1,20 @@
 # Pedido 02: o Japão atirou num asteroide
 
+**Salvar os vídeos nesta pasta do PC:** `D:\Neural Update\cenas-muse\02-tiro-no-asteroide`
+
 Vídeo teste vertical. O Muse gera só as 4 cenas. Voz, legenda, trilha e marca ficam com a edição do Neural Update.
 
 ## Ordem de trabalho
 1. Antes de gerar, dizer ao Marcelo quanto as 4 cenas gastam do limite dele e quanto gasta só a cena 1. Esperar o ok. Não comprar créditos.
-2. Gerar **só a cena 1**, salvar nesta pasta e parar.
+2. Gerar **só a cena 1**, salvar como `cena1.mp4` em `D:\Neural Update\cenas-muse\02-tiro-no-asteroide` e parar.
 3. Gerar as cenas 2, 3 e 4 só depois que o Marcelo aprovar a cena 1.
 
 Prazo: até 24/12/2026, porque os créditos vencem em 25/12.
 
 ## Formato
 - Modelo: Muse Video 2. Vertical 9:16.
-- 4 arquivos MP4 separados, sem juntar e sem cortar: `cena1.mp4`, `cena2.mp4`, `cena3.mp4`, `cena4.mp4`, nesta mesma pasta.
-- Usar cada prompt exatamente como está, em inglês, sem reescrever.
+- 4 arquivos MP4 separados, sem juntar e sem cortar: `cena1.mp4`, `cena2.mp4`, `cena3.mp4`, `cena4.mp4`, em `D:\Neural Update\cenas-muse\02-tiro-no-asteroide`.
+- Usar cada prompt exatamente como está, em inglês, sem reescrever. Cada um também está sozinho em `cena1-prompt.txt` a `cena4-prompt.txt`.
 
 ## As 4 cenas
 
