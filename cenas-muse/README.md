@@ -1,5 +1,7 @@
 # cenas-muse
 
+> Esta pasta existe igual nos ramos master e main. O Muse pode salvar as cenas em qualquer um dos dois.
+
 Pasta da Horvat (Muse) na Neural Update, criada a pedido do Marcelo em 23/12/2026.
 
 Aqui o Claude deixa a instrucao do que precisa para as cenas dos videos: tema, visual, duracao, formato e prazo.
