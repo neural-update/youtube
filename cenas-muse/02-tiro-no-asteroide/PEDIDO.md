@@ -5,9 +5,11 @@
 Vídeo teste vertical. O Muse gera só as 4 cenas. Voz, legenda, trilha e marca ficam com a edição do Neural Update.
 
 ## Ordem de trabalho
-1. Antes de gerar, dizer ao Marcelo quanto as 4 cenas gastam do limite dele e quanto gasta só a cena 1. Esperar o ok. Não comprar créditos.
-2. Gerar **só a cena 1**, salvar como `cena1.mp4` em `D:\Neural Update\cenas-muse\02-tiro-no-asteroide` e parar.
-3. Gerar as cenas 2, 3 e 4 só depois que o Marcelo aprovar a cena 1.
+A cena 1 já foi entregue. Só gerar as cenas 2, 3 e 4 depois do ok do Marcelo. Não comprar créditos.
+1. **Cena 2:** anexar `referencia-asteroide.png` (nesta pasta) como @Image1. Ela vem da cena 1 e serve só para o asteroide sair igual: rocha, cor e luz.
+2. **Cena 3:** anexar `referencia-asteroide.png` como @Image1 e um quadro nítido da nave, tirado da `cena2.mp4`, como @Image2. Assim a nave sai igual nas duas.
+3. **Cena 4:** sem imagem de referência.
+4. Salvar tudo em `D:\Neural Update\cenas-muse\02-tiro-no-asteroide`.
 
 Prazo: até 24/12/2026, porque os créditos vencem em 25/12.
 
@@ -30,14 +32,14 @@ Fala que a edição vai pôr por cima (não entra no prompt): Só uma câmera so
 
 Prompt:
 
-> One continuous shot, no cuts. Photorealistic space documentary footage. Open in deep shadow behind a dark asteroid, a rugged spinning-top shape nearly one kilometer wide, charcoal grey, covered in jagged boulders. An unmanned spacecraft floats still in the shadow, close to the rock: a box-shaped body wrapped in plain gold foil, two flat dark-blue solar wings with three panels each, two round flat white antennas on top. The camera rises slowly over the black boulder-covered horizon, leaving the spacecraft sheltered below. Bright sunlight breaks over the edge and reveals, on the far side, a tall sunlit cone of rock and dust spreading silently into black space. In the foreground a tiny plain metal cylinder with a single glass lens drifts alone, facing the plume, the light sliding across its lens. High contrast, cold shadows, warm rim light. Faint low hum. No speech. No music.
+> One continuous shot, no cuts. Photorealistic space documentary footage. The whole scene takes place on the asteroid from @Image1: charcoal-grey rock with a warm brown tint, jagged boulders and loose gravel, a sharply curved horizon that meets pure black space in a crisp clean edge. From 0 to 3 seconds: an unmanned spacecraft floats close behind the dark rock on the shadowed side, a box-shaped body wrapped in plain gold foil, two flat dark-blue solar wings with three panels each, two round flat white antennas on top, clearly outlined by bright silver rim light, while the camera rises quickly over the boulder-covered horizon. From 3 to 8 seconds: hard sunlight breaks over the edge and reveals a tiny plain metal cylinder with a single glass lens, floating alone in the foreground, large and sharp in the frame, facing a tall sunlit cone of warm brown dust and separate rock fragments that fly outward in straight lines into black space. The light slides across the lens. High contrast, warm highlights, deep black sky. Faint low hum. No speech. No music.
 
 ### cena3.mp4: o buraco e a volta (10 segundos)
 Fala que a edição vai pôr por cima (não entra no prompt): O chão abriu como areia, num buraco maior que um ônibus. Depois a nave voltou pra buscar a poeira enterrada.
 
 Prompt:
 
-> One continuous shot, no cuts. Photorealistic space documentary footage. From 0 to 4 seconds: looking straight down through thinning, sunlit dust at the surface of a dark asteroid, charcoal grey, covered in jagged boulders; the dust clears and reveals a fresh round crater about fifteen meters wide, its loose walls sliding inward like dry sand, the exposed soil inside darker than the ground around it. From 4 to 10 seconds: an unmanned spacecraft descends slowly into the upper frame beside the crater, a box-shaped body wrapped in plain gold foil, two flat dark-blue solar wings with three panels each, two round flat white antennas on top, one long slender tube pointing down from its belly. The tip of the tube touches the ground and a burst of black pebbles and fine dust springs up around it. The camera moves down gently the whole time. Hard white sunlight from the left, long sharp shadows, crisp mineral texture. Soft grainy crackle at contact. No speech. No music.
+> One continuous shot, no cuts. Photorealistic space documentary footage. The whole scene takes place on the asteroid from @Image1: charcoal-grey rock with a warm brown tint, jagged boulders and loose gravel, a sharply curved horizon that meets pure black space in a crisp clean edge. From 0 to 4 seconds: looking down at the ground through a few last sunlit grains of drifting dust, a fresh round crater about fifteen meters wide fills most of the frame, its loose walls sliding inward like dry sand, the exposed soil inside darker than the ground around it. From 4 to 10 seconds: the unmanned spacecraft from @Image2 descends slowly into the upper frame beside the crater, a box-shaped body wrapped in plain gold foil, two flat dark-blue solar wings with three panels each, two round flat white antennas on top, one long slender tube pointing down from its belly. The tip of the tube touches the ground and a burst of black pebbles and fine warm brown dust springs up around it. The camera moves down gently the whole time. Hard white sunlight from the left, long sharp shadows, deep black sky, crisp mineral texture. Soft grainy crackle at contact. No speech. No music.
 
 ### cena4.mp4: a cápsula chega na Terra (10 segundos)
 Fala que a edição vai pôr por cima (não entra no prompt): O tiro abriu uma cápsula do tempo: essa poeira está na Terra, e é mais velha que a própria Terra.
