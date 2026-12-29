@@ -1,0 +1,54 @@
+# Responde no TikTok quem comenta a palavra do produto (TELESCOPIO, PROJETOR, LUA3D). 29/12/2026.
+# Regras e textos: tiktok-comentarios/produtos.json. Pra desligar: ligado_desde = null.
+# O cron do GitHub falha muito; quem deve bater o relógio é o Worker do Cloudflare (dispatch com seco=false).
+name: tiktok-produto
+
+on:
+  schedule:
+    - cron: '4,19,34,49 * * * *'
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: 'Só mostrar, sem publicar'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+# grupo próprio: no grupo dos outros, uma rodada nova cancelaria a resposta à mão que está na espera
+concurrency:
+  group: tiktok-produto
+  cancel-in-progress: false
+
+jobs:
+  responde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Testar as regras
+        run: node tiktok-comentarios/produto.test.mjs
+      - name: Responder
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: node tiktok-comentarios/produto.mjs ${{ (github.event_name == 'workflow_dispatch' && inputs.seco) && '--seco' || '' }}
+      - name: Guardar quem já foi respondido
+        if: always()
+        run: |
+          f=tiktok-comentarios/produto-respondidos.json
+          if [ -z "$(git status --porcelain $f)" ]; then exit 0; fi
+          git config user.name  "tiktok-comentarios"
+          git config user.email "tiktok-comentarios@users.noreply.github.com"
+          git add $f
+          git commit -q -m "tiktok: pedidos de produto respondidos $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin master && git push -q origin HEAD:master && exit 0
+            sleep 4
+          done
+          exit 1
