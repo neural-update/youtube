@@ -13,6 +13,7 @@
  *  - só mexe no canal TikTok "neuralupdate1";
  *  - só APAGA post agendado que ele reconhece como item do plano (pela 1ª linha do texto) e que
  *    ficou fora dos 10 próximos — ele volta pra fila sozinho quando chegar a vez;
+ *  - NUNCA apaga post que sai em menos de 15 min nem post que o plano não vai recolocar;
  *  - post criado à mão no Buffer, que não está no plano, nunca é tocado.
  * Sem dependência nenhuma (fetch nativo do Node 18+). Chave: BUFFER_API_KEY (secret do GitHub
  * ou .env local).
@@ -57,11 +58,13 @@ async function gql(query) {
   const futuros = plano.itens.filter(i => i.dueAt > limite).sort((a, b) => a.dueAt < b.dueAt ? -1 : 1);
   const desejados = futuros.slice(0, FILA_MAX);
   const titulosDesejados = new Set(desejados.map(i => titulo(i.texto)));
-  const titulosDoPlano = new Set(plano.itens.map(i => titulo(i.texto)));
   const titulosNaFila = new Set(agendados.map(p => titulo(p.text)));
 
   // 1) tira da fila o que é do plano mas ficou pra depois dos 10 próximos (volta sozinho depois)
-  const sair = agendados.filter(p => titulosDoPlano.has(titulo(p.text)) && !titulosDesejados.has(titulo(p.text)));
+  //    Só sai quem o plano ainda vai recolocar (está nos futuros). Post perto da hora, atrasado ou
+  //    sem item futuro fica quieto: apagar um desses é perder o post (Pontinho azul, 26/12/2026).
+  const voltamDepois = new Set(futuros.slice(FILA_MAX).map(i => titulo(i.texto)));
+  const sair = agendados.filter(p => p.dueAt > limite && voltamDepois.has(titulo(p.text)) && !titulosDesejados.has(titulo(p.text)));
   for (const p of sair) {
     console.log(`${SECO ? '[seco] ' : ''}− sai por enquanto: ${p.dueAt.slice(0, 16)}  ${titulo(p.text).slice(0, 60)}`);
     if (!SECO) await gql(`mutation { deletePost(input: { id: ${q(p.id)} }) { __typename ... on MutationError { message } } }`);
