@@ -121,8 +121,13 @@ async function principal() {
         texto: c.message || '', id_autor: c.from?.id || c.from?.username || null, nosso: !!c.from?.isOwner,
         podeResponder: c.canReply !== false && !c.isHidden, nRespostas: c.replyCount || 0,
         respondido: (c.replies || []).some((r) => r.from?.isOwner) });
-    } catch (e) { errosLeitura++; console.log(`não li ${v.id}: ${e.message}`); }
+    } catch (e) {
+      // 400/404 = vídeo apagado: não é defeito do robô, não vira e-mail de erro a cada rodada
+      if (![400, 404].includes(e.status)) errosLeitura++;
+      console.log(`não li ${v.id}: ${e.message}`);
+    }
   }
+  if (videos.some((v) => v.commentCount) && !comentarios.length) throw new Error('nenhum comentário lido');
   const lista = escolhe({ comentarios, cfg, respondidos: estado.respondidos, manuais, falhas: estado.falhas, pessoa, seco });
   console.log(`vídeos: ${videos.length}; comentários lidos: ${comentarios.length}; ${seco ? 'pedidos' : 'a responder'}: ${lista.length}`);
   if (seco) {

@@ -1,21 +1,38 @@
 {
   "_leia": "Textos fixos do robô produto.mjs (TikTok). Só sai produto com aprovado_em preenchido (ok do Marcelo). O TikTok NAO tem link na bio: mandar sempre pro Instagram ou YouTube, nunca 'link da nossa bio'. palavras = valem em qualquer video; palavras_so_no_video = palavra comum de astronomia, so vale em video cuja legenda diz 'Comenta <palavra>'. Desligar tudo: ligado_desde = null.",
-  "ligado_desde": null,
+  "ligado_desde": "2026-12-29T13:12:40Z",
   "produtos": {
     "projetor": {
-      "palavras": ["PROJETOR", "PROJETOR DE GALAXIA", "PROJETOR GALAXIA", "PROJETOR DE GALAXIAS", "PROJETOR ASTRONAUTA"],
-      "palavras_so_no_video": ["GALAXIA"],
+      "palavras": [
+        "PROJETOR",
+        "PROJETOR DE GALAXIA",
+        "PROJETOR GALAXIA",
+        "PROJETOR DE GALAXIAS",
+        "PROJETOR ASTRONAUTA"
+      ],
+      "palavras_so_no_video": [
+        "GALAXIA"
+      ],
       "texto": "Opa! 🌌 O link do projetor de galáxia está na bio do nosso Instagram e no perfil do YouTube, é só procurar Neural Update lá. Você apaga a luz e o quarto vira céu estrelado!",
-      "aprovado_em": null
+      "aprovado_em": "2026-12-29T13:10:30Z"
     },
     "lua3d": {
-      "palavras": ["LUA3D", "LUA 3D", "LUMINARIA", "LUMINARIA LUA", "LUMINARIA LUA 3D", "ABAJUR LUA"],
+      "palavras": [
+        "LUA3D",
+        "LUA 3D",
+        "LUMINARIA",
+        "LUMINARIA LUA",
+        "LUMINARIA LUA 3D",
+        "ABAJUR LUA"
+      ],
       "texto": "Opa! 🌕 O link da luminária Lua 3D está na bio do nosso Instagram e no perfil do YouTube, é só procurar Neural Update lá. Você acende e parece que a Lua veio morar no seu quarto!",
-      "aprovado_em": null
+      "aprovado_em": "2026-12-29T13:10:30Z"
     },
     "telescopio": {
       "palavras": [],
-      "palavras_so_no_video": ["TELESCOPIO"],
+      "palavras_so_no_video": [
+        "TELESCOPIO"
+      ],
       "texto": "Opa! 🔭 O link do telescópio está na bio do nosso Instagram e no perfil do YouTube, é só procurar Neural Update lá. Dá pra ver as crateras da Lua e até os anéis de Saturno!",
       "aprovado_em": "2026-12-29T13:07:37Z"
     }
