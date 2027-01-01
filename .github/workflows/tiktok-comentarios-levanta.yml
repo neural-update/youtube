@@ -4,9 +4,6 @@
 name: tiktok-comentarios-levanta
 
 on:
-  push:
-    paths:
-      - 'tiktok-comentarios/levanta.gatilho'
   workflow_dispatch:
 
 permissions:
@@ -39,13 +36,13 @@ jobs:
           git config user.name  "tiktok-comentarios"
           git config user.email "tiktok-comentarios@users.noreply.github.com"
           for tentativa in 1 2 3 4 5; do
-            git fetch -q origin master
-            git reset --hard -q origin/master
+            git fetch -q origin levanta-fixados
+            git reset --hard -q origin/levanta-fixados
             cp /tmp/levantamento-tt.enc.json tiktok-comentarios/levantamento.enc.json
             git add tiktok-comentarios/levantamento.enc.json
             if git diff --cached --quiet; then echo "ja estava igual"; exit 0; fi
             git commit -q -m "tiktok comentarios: levantamento cifrado em $(date -u +%Y-%m-%dT%H:%MZ)"
-            if git push -q origin HEAD:master; then echo "salvo"; exit 0; fi
+            if git push -q origin HEAD:levanta-fixados; then echo "salvo"; exit 0; fi
             sleep 5
           done
           exit 1

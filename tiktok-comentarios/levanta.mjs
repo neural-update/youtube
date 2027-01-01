@@ -13,7 +13,7 @@ import { zernio } from './zernio.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const SAIDA = process.env.LEVANTA_SAIDA || path.join(AQUI, 'levantamento.enc.json');
-const DIAS = Number(process.env.LEVANTA_DIAS || 120); // vídeos dos últimos N dias
+const DIAS = Number(process.env.LEVANTA_DIAS || 15); // vídeos dos últimos N dias
 
 const CHAVE_PUBLICA = `-----BEGIN PUBLIC KEY-----
 MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEApnyYXiWgo7GPjZuOvazn
@@ -84,7 +84,7 @@ async function main() {
     lidos++;
     for (const c of cs) {
       const a = autor(c.from);
-      if (a.nosso) continue;
+      
       let fio = (c.replies || []).map(r => ({ id: r.id, ...autor(r.from), texto: r.message || '', em: r.createdTime }));
       if (c.repliesHasMore || (c.replyCount || 0) > fio.length) {
         try {
@@ -97,7 +97,7 @@ async function main() {
       const replicas = nossa ? fio.filter(r => !r.nosso && r.em > nossa.em) : [];
       comentarios.push({
         rede: 'tt', id: c.id, video: v.id, conta: v.accountId, link: v.permalink || c.url || null,
-        legenda_video: (v.content || '').slice(0, 80), em: c.createdTime, quem: a.quem, texto: c.message || '',
+        legenda_video: (v.content || '').slice(0, 80), em: c.createdTime, nosso: a.nosso, quem: a.quem, texto: c.message || '',
         curtidas: c.likeCount || 0, pode_responder: c.canReply !== false, escondido: !!c.isHidden,
         respondido: !!nossa, fio, nossa, replicas,
       });
@@ -109,7 +109,7 @@ async function main() {
     contas: [...new Set(videos.map(v => v.accountId))].length, erros: [...new Set(erros)].slice(0, 6),
   };
   console.log(JSON.stringify(resumo)); // só contagens em claro
-  fs.writeFileSync(SAIDA, JSON.stringify({ resumo_publico: resumo, envelope: cifra({ resumo, comentarios }) }, null, 1) + '\n', 'utf8');
+  fs.writeFileSync(SAIDA, JSON.stringify({ resumo_publico: resumo, envelope: cifra({ resumo, comentarios, videos: videos.map(v => ({ id: v.id, n: v.commentCount, em: v.createdTime || v.publishedAt || v.timestamp || null, t: (v.content || '').slice(0, 60) })) }) }, null, 1) + '\n', 'utf8');
 }
 
 main().catch(e => { console.error('ERRO: ' + (e.message || e)); process.exit(1); });
