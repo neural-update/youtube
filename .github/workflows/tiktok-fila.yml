@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: tiktok-fila
@@ -28,3 +28,17 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: node tiktok-fila-nuvem.js
+      - name: Guardar o estado (poupa a cota do Buffer)
+        if: always()
+        run: |
+          f=tiktok-fila-estado.json
+          if [ -z "$(git status --porcelain $f)" ]; then exit 0; fi
+          git config user.name "tiktok-fila"
+          git config user.email "actions@users.noreply.github.com"
+          git add $f
+          git commit -q -m "tiktok-fila: estado $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 4
+          done
+          exit 1

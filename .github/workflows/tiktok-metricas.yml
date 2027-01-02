@@ -7,8 +7,7 @@
 name: tiktok-metricas
 
 on:
-  schedule:
-    - cron: '3 1 * * *'
+  # 02/01/2027: relógio DESLIGADO para poupar a cota do Buffer. Os Sensores diarios já leem os mesmos números 1x por dia.
   workflow_dispatch:
 
 permissions:
