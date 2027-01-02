@@ -1,30 +1,18 @@
-# Repõe a fila do TikTok no Buffer (10 próximos posts do tiktok-plano.json).
-# Roda a cada 6h. O relógio do GitHub atrasa às vezes — não importa aqui: quem segura o
-# horário exato do post é o Buffer; este job só recarrega a fila. (11/09/2026)
+# RAMO TEMPORÁRIO de diagnóstico: aqui este arquivo só lê. O robô de verdade é o do master.
 name: tiktok-fila
-
 on:
-  schedule:
-    - cron: '17 */6 * * *'
   workflow_dispatch:
-
 permissions:
   contents: read
-
-concurrency:
-  group: tiktok-fila
-  cancel-in-progress: false
-
 jobs:
-  repor:
+  diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - name: Repor fila do Buffer
-        env:
+        with: { node-version: '22' }
+      - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: node tiktok-fila-nuvem.js
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: node diag/cota.mjs
